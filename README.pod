@@ -4,6 +4,18 @@
 
 broom - a disk cleaning utility for developers
 
+=head1 PROJECT STATUS
+
+B<broom is no longer maintained.> Consider using
+L<clean-dev-dirs|https://github.com/clean-dev-dirs/clean-dev-dirs> instead.
+It is not a drop-in replacement: it deletes known build directories rather
+than running each build tool's clean command, and it does not run "git gc".
+
+B<Security warning:> broom can execute arbitrary commands embedded in the
+names of directories it scans, B<even with --dry-run>. No fix is planned.
+Do not run it on directories containing untrusted content, and preferably
+uninstall it.
+
 =begin html
 
 <a href="https://asciinema.org/a/102852" target="_blank"><img src="http://i.imgur.com/VoqGIzo.png" width="717"/></a>
